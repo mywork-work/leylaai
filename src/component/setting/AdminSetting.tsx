@@ -2366,8 +2366,8 @@ const AdminSetting = () => {
                         type={`text`}
                         id={`agoraAppCertificate`}
                         name={`agoraAppCertificate`}
-                        label={`Agoraapp certificate`}
-                        placeholder={`Agoraapp certificate`}
+                        label={`Agoraapp Token`}
+                        placeholder={`Agoraapp Token`}
                         errorMessage={
                           error.agoraAppCertificate && error.agoraAppCertificate
                         }
